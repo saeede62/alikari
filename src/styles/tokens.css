@@ -1,0 +1,25 @@
+:root {
+  /* Warm ivory, beige and champagne — the ALIKARI palette */
+  --ivory: #fcf9f3;
+  --cream: #f7f1e6;
+  --sand: #efe6d6;
+  --champagne: #e0cba8;
+  --gold: #b3874f;
+
+  --ink: #241f19;
+  --ink-2: #4c443a;
+  --ink-3: #7c7265;
+
+  --line: rgba(36, 31, 25, 0.12);
+  --line-soft: rgba(36, 31, 25, 0.07);
+  --shadow: 0 30px 70px -40px rgba(74, 56, 32, 0.45);
+
+  --radius-lg: 22px;
+  --radius-sm: 12px;
+
+  --max: 1240px;
+  --gutter: clamp(20px, 4.5vw, 44px);
+
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Jost', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
