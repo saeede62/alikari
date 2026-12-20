@@ -1,24 +1,29 @@
 :root {
-  /* Warm ivory, beige and champagne — the ALIKARI palette */
-  --ivory: #fcf9f3;
-  --cream: #f7f1e6;
+  /* ALIKARI — bright luxury palette */
+  --ivory: #fdfbf8;
+  --cream: #f8f2e7;
   --sand: #efe6d6;
   --champagne: #e0cba8;
-  --gold: #b3874f;
+  --gold: #c5a059;
+  --gold-deep: #b3874f;
+  --bronze: #3d2b1f;
+  --bronze-soft: #4a3527;
 
-  --ink: #241f19;
-  --ink-2: #4c443a;
-  --ink-3: #7c7265;
+  --ink: #1a1a1a;
+  --ink-2: #4a4038;
+  --ink-3: #8a7f70;
 
-  --line: rgba(36, 31, 25, 0.12);
-  --line-soft: rgba(36, 31, 25, 0.07);
-  --shadow: 0 30px 70px -40px rgba(74, 56, 32, 0.45);
+  --line: rgba(26, 22, 18, 0.12);
+  --line-soft: rgba(26, 22, 18, 0.07);
+  --shadow: 0 30px 70px -45px rgba(74, 56, 32, 0.5);
 
-  --radius-lg: 22px;
+  --radius-lg: 26px;
+  --radius-md: 18px;
   --radius-sm: 12px;
 
-  --max: 1240px;
-  --gutter: clamp(20px, 4.5vw, 44px);
+  --max: 1280px;
+  --gutter: clamp(20px, 4.2vw, 48px);
+  --header-h: 88px;
 
   --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   --font-sans: 'Jost', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
